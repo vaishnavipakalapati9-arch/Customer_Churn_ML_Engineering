@@ -209,3 +209,6 @@ python tests/benchmark_api.py
 ## 14. Conclusion
 
 This project demonstrates an end-to-end customer churn prediction workflow, from data preparation and model evaluation to API-based inference, performance benchmarking and drift monitoring.
+
+# Customer_Churn_ML_Engineering
+End-to-end Customer Churn Prediction using Machine Learning, FastAPI, performance benchmarking and drift monitoring.
